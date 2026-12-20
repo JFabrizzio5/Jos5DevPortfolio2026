@@ -191,7 +191,7 @@ def pagina(t):
 <meta name="description" content="{t['desc']}">
 <link rel="canonical" href="{WEB.rstrip('/')}{t['raiz']}">
 <link rel="alternate" hreflang="es" href="{WEB}"><link rel="alternate" hreflang="en" href="{WEB}en/"><link rel="alternate" hreflang="x-default" href="{WEB}">
-<meta name="theme-color" content="#07060d">
+<meta name="theme-color" content="#000000">
 <meta property="og:type" content="profile"><meta property="og:title" content="{t['titulo']}"><meta property="og:description" content="{t['desc']}"><meta property="og:url" content="{WEB.rstrip('/')}{t['raiz']}"><meta property="og:image" content="{WEB}assets/img/compartir.jpg"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script>(function(){{var q=/[?&]lite=([01])/.exec(location.search),c=navigator.connection||{{}},r=matchMedia('(prefers-reduced-motion: reduce)').matches,l=q?q[1]==='1':(r||c.saveData===true||/(^|-)2g$/.test(c.effectiveType||'')||(navigator.deviceMemory&&navigator.deviceMemory<4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4));window.LITE=!!l;var d=document.documentElement.classList;l&&d.add('lite');r&&d.add('reducido')}})()</script>
@@ -202,21 +202,21 @@ def pagina(t):
 </head>
 <body>
 <a class="saltar" href="#camino">{t['saltar']}</a>
-<nav class="nav" aria-label="{'Principal' if L == 'es' else 'Main'}"><a class="marca" href="{t['raiz']}">Jos5dev</a><a class="sec" href="#camino">{t['n1']}</a><a class="sec" href="#cometax-texto">{t['n2']}</a><a class="sec" href="#entrevista">{t['n3']}</a><a class="idioma" href="{t['otra']}" lang="{t['otra_l']}" hreflang="{t['otra_l']}">{t['otra_n']}</a><a class="boton" href="mailto:cometax@cometax.click">{t['cta']}</a></nav>
+<nav class="nav" aria-label="{'Principal' if L == 'es' else 'Main'}"><a class="marca" href="{t['raiz']}">jos5dev</a><a class="sec" href="#camino">{t['n1']}</a><a class="sec" href="#cometax-texto">{t['n2']}</a><a class="sec" href="#entrevista">{t['n3']}</a><a class="idioma" href="{t['otra']}" lang="{t['otra_l']}" hreflang="{t['otra_l']}">{t['otra_n']}</a><a class="boton" href="mailto:cometax@cometax.click">{t['cta']}</a></nav>
 <main>
 <section id="inicio" class="escena" style="--alto:380vh"><div class="fijo">
 <div class="ciudad"></div><i class="cometa"></i>
 <div class="palabras" aria-hidden="true">{"".join(f'<span style="--n:{len(re.sub("<[^>]+>", "", w))}"{" class=larga" if "<i>" in w else ""}>{w}</span>' for w in (t["w1"], t["w2"], t["w3"], t["w4"]))}</div>
 <img class="persona" src="/assets/img/joseph.webp" alt="Joseph Fabrizzio" width="1086" height="1448" fetchpriority="high"><div class="sombra"></div>
-<div class="quien"><h1>Joseph Fabrizzio</h1><p>{t['cargo']}</p><div class="acciones"><a class="boton" href="mailto:cometax@cometax.click">{t['cta']}</a><a class="boton linea" href="#entrevista">{t['cta2']}</a></div></div>
+<div class="quien"><p class="consola" aria-hidden="true">whoami</p><h1>Joseph Fabrizzio</h1><p>{t['cargo']}</p><div class="acciones"><a class="boton" href="mailto:cometax@cometax.click">{t['cta']}</a><a class="boton linea" href="#entrevista">{t['cta2']}</a></div></div>
 <div class="frase"><p>{t['f1']}</p><p>{t['f2']}</p></div>
 </div></section>
 
-<section id="camino" class="escena" style="--alto:1280vh"><div class="fijo">{camino.mundo(logo)}<div class="camino-velo"></div><h2 class="camino-titulo">{t['cam_t']}</h2><div class="etapas">{etapas}</div></div></section>
+<section id="camino" class="escena" style="--alto:1280vh"><div class="fijo">{camino.mundo(logo)}<div class="camino-velo"></div><h2 class="camino-titulo">{t['cam_t']}</h2><p class="consola camino-cmd" aria-hidden="true">git log --reverse</p><div class="etapas">{etapas}</div></div></section>
 
 <section id="logros" class="seccion"><div class="encabezado aparece"><h2>{t['l_t']}</h2></div><div class="logros">{''.join(f'<article class="aparece"><strong>{a}</strong><div><p>{b}</p><small>{c}</small></div></article>' for a, b, c in t['l'])}</div></section>
 
-<section id="proyectos" class="seccion"><div class="encabezado aparece"><h2>{t['p_t']}</h2><p>{t['p_p']}</p></div><ul class="proyectos">{lista}</ul></section>
+<section id="proyectos" class="seccion"><div class="encabezado aparece"><p class="consola" aria-hidden="true">ls {'proyectos' if L == 'es' else 'projects'}/</p><h2>{t['p_t']}</h2><p>{t['p_p']}</p></div><ul class="proyectos">{lista}</ul></section>
 
 <section id="tecnologia" class="escena" style="--alto:420vh"><div class="fijo">
 <h2 class="tec-titulo">{t['tec']}</h2><div class="mesa"><div class="tablero">{piezas}</div></div>
@@ -243,11 +243,11 @@ def pagina(t):
 
 <section class="seccion credenciales"><img data-tarde="/assets/svg/credenciales-{L}.svg" alt="{t['c_alt']}" width="1600" height="820"><p>{t['c_p']} <a class="liga" href="https://www.credly.com/users/joseph-fabrizzio-hernandez-gonzalez">Credly</a> {t['c_y']} <a class="liga" href="https://github.com/JFabrizzio5#certificaciones">GitHub</a>.</p></section>
 
-<section id="entrevista" class="seccion entrevista"><div><h2>{t['e1']} <span>{t['e2']}</span></h2><ul class="preguntas">{''.join(f'<li><a href="{QA}{u}">{a}</a></li>' for a, u in t['e'])}</ul><a class="boton" href="{t['e_u']}">{t['e_b']}</a></div><img data-tarde="/assets/img/joseph-duda.webp" alt="{t['duda_alt']}" width="1086" height="1448"></section>
+<section id="entrevista" class="seccion entrevista"><div><p class="consola" aria-hidden="true">man joseph</p><h2>{t['e1']} <span>{t['e2']}</span></h2><ul class="preguntas">{''.join(f'<li><a href="{QA}{u}">{a}</a></li>' for a, u in t['e'])}</ul><a class="boton" href="{t['e_u']}">{t['e_b']}</a></div><img data-tarde="/assets/img/joseph-duda.webp" alt="{t['duda_alt']}" width="1086" height="1448"></section>
 
 <section id="dudas" class="seccion"><div class="encabezado"><h2>{t['d_t']}</h2></div><div class="dudas">{''.join(f'<details><summary>{a}</summary><p>{b}</p></details>' for a, b in t['d'])}</div></section>
 
-<section id="contacto" class="seccion contacto"><h2>{t['k_t']}</h2><p>{t['k_p']}</p><div class="acciones"><a class="boton" href="mailto:cometax@cometax.click">cometax@cometax.click</a><a class="boton linea" href="https://cometax.click/diagnostico/">{t['k_b2']}</a></div></section>
+<section id="contacto" class="seccion contacto"><p class="consola" aria-hidden="true">mail cometax@cometax.click</p><h2>{t['k_t']}</h2><p>{t['k_p']}</p><div class="acciones"><a class="boton" href="mailto:cometax@cometax.click">cometax@cometax.click</a><a class="boton linea" href="https://cometax.click/diagnostico/">{t['k_b2']}</a></div></section>
 </main>
 <footer><span>{t['pie']}</span>{''.join(f'<a href="{u}" rel="me">{n}</a>' for n, u in REDES.items())}<a href="/clasico/">{t['viejo']}</a></footer>
 <script type="module" src="/js/main.js"></script>
