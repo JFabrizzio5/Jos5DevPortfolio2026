@@ -104,3 +104,15 @@ $$('[data-copia]').forEach((b) => b.addEventListener('click', async () => {
   try { await navigator.clipboard.writeText(b.dataset.copia); b.textContent = b.dataset.listo } catch { b.textContent = b.dataset.copia }
   setTimeout(() => { b.textContent = antes }, 1800)
 }))
+
+// ---- Consola: cada comando se escribe la primera vez que se ve
+if (!document.documentElement.classList.contains('reducido')) {
+  const ver = new IntersectionObserver((es) => es.forEach(({ isIntersecting, target: el }) => {
+    if (!isIntersecting) return
+    ver.unobserve(el)
+    const t = el.dataset.t; let n = 0
+    const tecla = () => { el.textContent = t.slice(0, ++n); if (n < t.length) setTimeout(tecla, 55 + Math.random() * 70) }
+    setTimeout(tecla, 350)
+  }), { threshold: .6 })
+  $$('.consola').forEach((el) => { el.dataset.t = el.textContent; el.textContent = ''; ver.observe(el) })
+}
