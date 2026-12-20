@@ -1,0 +1,73 @@
+# Joseph Fabrizzio Hernández González (Jos5dev)
+
+> Programador mexicano, líder técnico y cofundador de CometaX, consultora de software en Ciudad de México. Mi historia, mis proyectos y cómo trabajo.
+
+- 10 años: Quería saber cómo estaba hecho Minecraft Lo busqué, encontré que era Java y me puse a aprender. Casi todo estaba en inglés y yo no sabía ni buscar los errores.
+- 2017: Le di cuerpo al código En la secundaria técnica aprendí electrónica y Arduino. Con mi equipo de minisumo quedamos en tercer y cuarto lugar nacional.
+- 2020: La pandemia me dio clientes Empecé cobrando a los 14, dando clases y reparando computadoras. Después hice páginas y sistemas de pedidos. Nadie preguntaba mi edad. Hubo páginas completas por 200 pesos.
+- 2022: Las primeras empresas y un robot Entré a Kanoha TI y a Donkeyfood, un sistema para cafeterías. Y programé en DonkPink, un equipo de FIRST Tech Challenge que ganó un premio regional y otro nacional.
+- 2023: Mi primer equipo En Oblivion Corp dirigí a cinco personas. Hicimos juegos de terapia para niños con discapacidad, con un diario para que su familia viera los avances.
+- 2024: Un sistema tras otro Certificados con QR para Escuela Valle, un mercado para la comunidad del Poli y las ventas de Avapa Joyerías. Y en un solo día, MODSaes: una extensión para armar horarios que pasó de 2,000 descargas.
+- Director: De programador a dirigir los proyectos Entré a JMB Contadores en 2023. Al año siguiente ya dirigía sus proyectos de TI: una plataforma fiscal con 157 bases, una por empresa, y unas 5,700 descargas del SAT al mes.
+- 19 años: Aposté el semestre y me titulé Dejé la universidad para presentar el examen del Ceneval. Todos parecían tener más de 40. Pasé, defendí mi proyecto y salí licenciado en Informática por experiencia.
+- 2025: Los sistemas que nadie quería tocar Con Punto Zip llevé a la nube el sistema de CROC Seguros, del que solo quedaba el compilado. También hice la plataforma de precios de TRATON / International y el aula en línea de un programa académico de Merck.
+- 2026: Una red de gasolineras Armé un equipo de cuatro para PermerGas, con más de 16 estaciones, y pasamos 26 funciones de AWS a una sola API. También dirigí la modernización del sitio del hotel The Alest.
+- Hoy: Construyo lo mío Cofundé CometaX, donde hacemos sistemas para empresas y nuestros propios productos. Y lo cuento en videos, por si a alguien de 10 años le sirve.
+
+## Proyectos
+
+- CometaX (Desde 2025): Consultora de software que cofundé: sistemas a la medida, IA aplicada y mantenimiento.
+- Rankit (CometaX): Torneos de esports: repeticiones, marcador en vivo y conexión con OBS. Laravel, .NET y Python.
+- Eventotes (CometaX): Salones de eventos: reservas, contratos con firma digital, pagos y una página por cliente.
+- JFastFramework (2026): Mi framework de microservicios sobre FastAPI, abierto y publicado en PyPI.
+- PermerGas (2025 a 2026): Red de más de 16 gasolineras: Spring Boot, Angular, NestJS y monitoreo con Grafana.
+- The Alest (2026): Modernización del sitio del hotel, con cuatro desarrolladores y marketing.
+- JMB Contadores (2023 a 2026): Plataforma contable y fiscal: Laravel, FastAPI, Vue y MongoDB. Entré como programador y terminé de director de proyectos de TI.
+- TRATON / International (Con Punto Zip): Precios e inventario de camiones seminuevos para 19 distribuidores. .NET 10, Angular y más de 300 pruebas.
+- CROC Seguros (Con Punto Zip): Rescate de un sistema en Visual Basic .NET sin código fuente, de un servidor local a AWS.
+- Máster en Endoginecología (Con Punto Zip): Aula en línea de un programa académico de Merck: videos, evaluaciones y constancias. Laravel y Livewire.
+- Docs en Línea (Con Punto Zip): Pagos de suscripciones, inscripciones y las votaciones de un festival de cine.
+- MODSaes-Open (2024): Extensión de Chrome para armar horarios en el IPN. Hecha en un día, con más de 2,000 descargas.
+- Avapa Joyerías (2024): Sistema de ventas y panel administrativo.
+- Escuela Valle (2023 a 2024): Escuela de inglés: inscripciones, calificaciones y certificados que se validan con QR. Django, Vue y Kotlin.
+- Polimarket (2023 a 2024): Mercado digital para la comunidad del Politécnico, con mensajes y correos.
+- Oblivion Corp (2023): Juegos web de terapia para niños con discapacidad y un diario para sus familias.
+- DonkPink (2022 a 2023): Programación del robot en FIRST Tech Challenge. Connect Award regional y Control Award nacional.
+- Donkeyfood (2022 a 2023): Sistema web y móvil para una cadena de cafeterías, en Java.
+- Kanoha TI (2022): Contenido digital con criptomonedas, en Kotlin y con MetaMask.
+
+## CometaX
+
+Somos una consultora de software en Ciudad de México. Trabajamos con pequeñas y medianas empresas de todo el país: entendemos la operación, construimos el sistema y lo cuidamos cada mes.
+
+- Software a la medida: Sistemas web, aplicaciones móviles y paneles hechos para tu operación.
+- Rescate de sistemas: Tomamos lo que dejó otro proveedor, aunque falten documentos o código.
+- Integraciones: Conectamos tu punto de venta, tu contabilidad, tus pagos y tus hojas de cálculo.
+- Automatización: Lo que tu equipo copia y pega todos los días se hace solo.
+- Inteligencia artificial: Búsqueda en tus documentos, voz a texto y clasificación, donde sí ahorra tiempo.
+- Mantenimiento mensual: Alguien contesta cuando algo se rompe, con planes y precios publicados.
+
+## Preguntas
+
+**¿Cómo elijo una consultora de software en México?** Pide tres cosas: que entienda tu negocio antes de cotizar, que el código y los accesos queden a tu nombre y que te enseñe un avance funcionando cada dos semanas. Si alguna te la niegan, sigue buscando. CometaX ofrece un diagnóstico gratuito para empezar.
+
+**¿Me conviene un programador independiente o una consultora?** Un programador independiente funciona bien para algo pequeño y definido. Una consultora conviene cuando el sistema sostiene tu operación y necesitas que alguien conteste aunque una persona se enferme. He trabajado de las dos formas.
+
+**¿Qué distingue a un buen líder técnico?** Que te explica el riesgo en dinero y no en siglas, que deja a otros capaces de seguir sin él y que dice que no cuando hace falta. Pregúntale por un error suyo: la respuesta te dice más que su currículum.
+
+**¿Puedes rescatar un sistema que hizo otra persona?** Sí, es de lo que más hago. Primero reviso qué hay, quién tiene los accesos y qué se puede perder. Después decidimos si conviene arreglar, migrar por partes o rehacer. He migrado un sistema del que solo quedaba el programa compilado.
+
+**¿Trabajas con empresas fuera de Ciudad de México?** Sí. Vivo en Ciudad de México y he trabajado a distancia con empresas de otros lugares, en español.
+
+## Enlaces
+
+- CometaX: https://cometax.click
+- Rankit: https://rankit.pro
+- Eventotes: https://eventotes.com
+- Entrevista: https://jfabrizzio5.github.io/Preguntas-Jos5dev/
+- TikTok: https://www.tiktok.com/@jos5dev
+- Instagram: https://www.instagram.com/jos5dev/
+- YouTube: https://www.youtube.com/@Jos5Dev
+- Facebook: https://www.facebook.com/profile.php?id=61596376684305
+- LinkedIn: https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/
+- GitHub: https://github.com/JFabrizzio5

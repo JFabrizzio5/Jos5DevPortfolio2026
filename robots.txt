@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /clasico/
+Sitemap: https://jos5dev.com/sitemap.xml
